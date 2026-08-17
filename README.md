@@ -4,12 +4,14 @@
 ---
 
 ## 📌 THÔNG TIN HỌC VIÊN & BÀI NỘP
-- **Họ và tên / MSV người thực hiện (Interviewer)**: Trần Kiên — MSV: `2A202601598`
+- **Thành viên nhóm thực hiện (Interviewers)**: 
+  1. **Trần Kiên** — MSV: `2A202601598`
+  2. **Nguyễn Phú Quang** — MSV: `2A202602017`
 - **Tên Repository / Thư mục bài nộp**: `Track1_Day02_2A202601598_TranKien`
 - **Thư mục 2 Bản Ghi Âm Phỏng Vấn (Google Drive)**: 👉 [Link Drive 2 Bản Ghi Âm Phỏng Vấn](https://drive.google.com/drive/folders/1q-89ERFENbhKcShfAWp4BWJYLcZ-g2gT)
 - **Danh tính 2 Người Được Phỏng Vấn (MSV & Timestamps phỏng vấn)**:
-  1. Người 1: **`MSV_02017`** (Khung thời gian: **12:00:00 — 12:04:30**, 17/08/2026)
-  2. Người 2: **`MSV_01628`** (Khung thời gian: **12:05:00 — 12:09:30**, 17/08/2026)
+  1. **`MSV_02017`** (Khung thời gian: **12:00:00 — 12:04:30**, 17/08/2026)
+  2. **`MSV_01628`** (Khung thời gian: **12:05:00 — 12:09:30**, 17/08/2026)
 - **Ngày thực hiện**: 17/08/2026
 
 ---
@@ -175,7 +177,7 @@
 
 - [x] **Gate 1: Problem Framing** — Đã gỡ Solution directive thành năng lực trung tính; thiết lập chuỗi suy luận logic từ Solution → Change → Actor → JTBD → Pain Hypotheses A/B sắc bén & Evidence Map chi tiết.
 - [x] **Gate 2: Interview Design** — Thiết lập Big 3 gắn chặt với mục tiêu kiểm chứng giả thuyết; Conversation Guide hỏi 100% về quá khứ và hành vi thực tế, không pitch solution.
-- [x] **Gate 3: Interview Practice** — Thực hiện phỏng vấn mô phỏng chi tiết 2 lượt (xem file [`interview/notes.md`](file:///c:/Users/Admin/OneDrive/Desktop/Track%201_Day02/interview/notes.md)), ghi chép tách biệt rõ Ràng giữa Facts & Interpretation, có đầy đủ consent & link Drive 2 bản ghi nối tiếp (12:00:00 - 12:04:30 & 12:05:00 - 12:09:30).
+- [x] **Gate 3: Interview Practice** — Thực hiện phỏng vấn mô phỏng chi tiết 2 lượt bởi nhóm học viên (Trần Kiên & Nguyễn Phú Quang), ghi chép tách biệt rõ Ràng giữa Facts & Interpretation, có đầy đủ consent & link Drive 2 bản ghi cho `MSV_02017` và `MSV_01628`.
 - [x] **Gate 4: Reflection & Revision** — Trả lời thẳng thắn 3 câu hỏi suy ngẫm, chỉ ra lỗi hỏi dẫn dắt và ban hành Revised Conversation Guide hoàn chỉnh.
 
 ---

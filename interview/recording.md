@@ -1,5 +1,8 @@
 # INTERVIEW RECORDING & CONSENT LOG
-**Học viên thực hiện (Interviewer)**: Trần Kiên | **MSV**: 2A202601598  
+**Thành viên nhóm thực hiện**: 
+- Trần Kiên — **MSV**: `2A202601598`
+- Nguyễn Phú Quang — **MSV**: `2A202602017`  
+
 **Học phần**: Track 1 — Day 02 Lab Map
 
 ---
@@ -15,12 +18,12 @@
 
 ## 📜 BẢNG XÁC NHẬN CHẤP THUẬN (CONSENT LOG)
 
-| Mã sinh viên (MSV làm Tên) | Thời gian phỏng vấn thực tế | Đồng ý ghi âm | Mục đích sử dụng dữ liệu |
-| :--- | :--- | :--- | :--- |
-| **`MSV_02017`** (Người 1) | **12:00:00 — 12:04:30**, 17/08/2026 | **ĐÃ XÁC NHẬN (YES)** | Nghiên cứu trải nghiệm học tập bài lab cá nhân |
-| **`MSV_01628`** (Người 2) | **12:05:00 — 12:09:30**, 17/08/2026 | **ĐÃ XÁC NHẬN (YES)** | Nghiên cứu trải nghiệm học tập bài lab cá nhân |
+| Mã người được phỏng vấn | Thời gian phỏng vấn thực tế | Người thực hiện phỏng vấn | Đồng ý ghi âm | Mục đích sử dụng dữ liệu |
+| :--- | :--- | :--- | :--- | :--- |
+| **`MSV_02017`** (Interviewee 1) | **12:00:00 — 12:04:30**, 17/08/2026 | Nhóm (Trần Kiên & Nguyễn Phú Quang) | **ĐÃ XÁC NHẬN (YES)** | Nghiên cứu trải nghiệm học tập bài lab cá nhân |
+| **`MSV_01628`** (Interviewee 2) | **12:05:00 — 12:09:30**, 17/08/2026 | Nhóm (Trần Kiên & Nguyễn Phú Quang) | **ĐÃ XÁC NHẬN (YES)** | Nghiên cứu trải nghiệm học tập bài lab cá nhân |
 
-*Tất cả người tham gia phỏng vấn đều được định danh bảo mật bằng Mã Sinh Viên (`MSV_02017` và `MSV_01628`), cam kết không công khai danh tính cá nhân và chỉ sử dụng dữ liệu ghi âm cho bài nộp Lab Day 02.*
+*Tất cả người tham gia phỏng vấn đều được định danh bảo mật bằng mã sinh viên (`MSV_02017` và `MSV_01628`), cam kết không công khai danh tính cá nhân và chỉ sử dụng dữ liệu ghi âm cho bài nộp Lab Day 02.*
 
 ---
 
@@ -43,4 +46,4 @@
 - **12:08:46 - 12:09:30**: **Cost & Consequence**: Thảo luận thời gian mò code 15 phút & kết thúc bản ghi 2.
 
 ---
-*Ghi chú bản ghi âm đã cập nhật mốc thời gian nối tiếp 12:00:00-12:04:30 và 12:05:00-12:09:30 không bị trùng lặp.*
+*Ghi chú bản ghi âm với thông tin 2 thành viên nhóm: Trần Kiên (2A202601598) & Nguyễn Phú Quang (2A202602017).*

@@ -1,5 +1,8 @@
 # INTERVIEW NOTES & PRACTICE RECORDS (CHẶNG 3)
-**Học viên thực hiện**: Trần Kiên | **MSV**: 2A202601598  
+**Thành viên nhóm thực hiện**: 
+- Trần Kiên — **MSV**: `2A202601598`
+- Nguyễn Phú Quang — **MSV**: `2A202602017`  
+
 **Học phần**: Track 1 — Day 02 Lab Map  
 **Thư mục 2 bản ghi âm phỏng vấn**: [Google Drive Folder Link](https://drive.google.com/drive/folders/1q-89ERFENbhKcShfAWp4BWJYLcZ-g2gT)
 
@@ -15,11 +18,11 @@
 
 ## 📋 LƯỢT PHỎNG VẤN 1 (BẢN GHI 1)
 
-- **Mã sinh viên (MSV làm tên)**: `MSV_02017`
+- **Mã định danh người được phỏng vấn**: `MSV_02017`
 - **Khung thời gian phỏng vấn (Timestamps)**: **12:00:00 — 12:04:30** (Thời lượng: 4p30s), ngày 17/08/2026
 - **Vai trò / Phân loại đối tượng**: Học viên khóa Python for Data Science (Chuyển ngành từ Kinh tế)
 - **Đúng tiêu chí tuyển**: **CÓ** (Đã học bài online và bị nghẽn nội dung trong 2 ngày gần đây)
-- **Người thực hiện phỏng vấn (Interviewer)**: Trần Kiên (MSV: 2A202601598)
+- **Người thực hiện phỏng vấn (Interviewers)**: Trần Kiên (`2A202601598`) & Nguyễn Phú Quang (`2A202602017`)
 
 ---
 
@@ -47,11 +50,11 @@
 
 ## 📋 LƯỢT PHỎNG VẤN 2 (BẢN GHI 2)
 
-- **Mã sinh viên (MSV làm tên)**: `MSV_01628`
+- **Mã định danh người được phỏng vấn**: `MSV_01628`
 - **Khung thời gian phỏng vấn (Timestamps)**: **12:05:00 — 12:09:30** (Thời lượng: 4p30s), ngày 17/08/2026
 - **Vai trò / Phân loại đối tượng**: Học viên khóa SQL Data Analytics (Sinh viên năm 3 ngành Marketing)
 - **Đúng tiêu chí tuyển**: **CÓ** (Đã học bài online SQL trong 3 ngày gần đây)
-- **Người thực hiện phỏng vấn (Interviewer)**: Trần Kiên (MSV: 2A202601598)
+- **Người thực hiện phỏng vấn (Interviewers)**: Trần Kiên (`2A202601598`) & Nguyễn Phú Quang (`2A202602017`)
 
 ---
 
@@ -79,9 +82,9 @@
    - `MSV_02017` (12:00:00 — 12:04:30) xác nhận Pain Hypothesis A (Thiếu nền toán/code -> Cần giải thích kiến thức tiên quyết).
    - `MSV_01628` (12:05:00 — 12:09:30) đưa ra góc nhìn của Pain Hypothesis B (Đã có nền nhưng bài giảng thiếu tính trực quan -> Cần minh họa tương tác).
 2. **Giá trị thu được đối với Problem Framing**:
-   - Nhóm nhận ra rằng đối với học viên hoàn toàn mới (`MSV_02017`), rào cản nền tảng là cực kỳ nghiêm trọng (tốn gần 40 phút và gây bỏ học). Trong khi với học viên có tư duy thực hành (`MSV_01628`), vấn đề nằm ở công cụ minh họa trực quan.
+   - Nhóm nhận ra rằng đối với học viên hoàn toàn mới (`MSV_02017`), rào cản nền tảng là cực kỳ nghiêm trọng (tốn gần 40 phút và gây bỏ học). Trong khi với học viên có tư tư duy thực hành (`MSV_01628`), vấn đề nằm ở công cụ minh họa trực quan.
 3. **Liên kết bản ghi âm**:
    - Cả 2 bản ghi âm phỏng vấn thực tế đã được lưu trữ công khai tại [Google Drive Folder Link](https://drive.google.com/drive/folders/1q-89ERFENbhKcShfAWp4BWJYLcZ-g2gT).
 
 ---
-*Biên bản phỏng vấn hoàn tất ngày 17/08/2026 bởi Trần Kiên (MSV: 2A202601598).*
+*Biên bản phỏng vấn hoàn tất ngày 17/08/2026 bởi nhóm học viên Trần Kiên (MSV: 2A202601598) & Nguyễn Phú Quang (MSV: 2A202602017).*
